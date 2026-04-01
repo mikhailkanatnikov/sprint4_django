@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}
+  Ошибка доступа
+{% endblock %}
+
+{% block content %}
+  <h1>403 — Доступ запрещён</h1>
+  <p>У вас нет прав для просмотра этой страницы.</p>
+  <a href="{% url 'index' %}">Вернуться на главную</a>
+{% endblock %}

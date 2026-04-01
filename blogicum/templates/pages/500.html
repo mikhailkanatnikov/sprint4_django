@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}
+  Ошибка сервера
+{% endblock %}
+
+{% block content %}
+  <h1>500 — Ошибка сервера</h1>
+  <p>Что-то пошло не так. Мы уже работаем над этим.</p>
+  <a href="{% url 'index' %}">Вернуться на главную</a>
+{% endblock %}
